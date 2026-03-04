@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "B站视频笔记",
+  "version": "1.0",
+  "description": "分别存储不同视频下的笔记",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "查看页面笔记"
+  }
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- 引入CSS样式 -->
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="popup-content">
+    <h3>当前页面信息</h3>
+    <div id="url-display">加载中...</div>
+    <div id="notes-area">
+      <textarea id="note-input" placeholder="添加笔记..."></textarea>
+      <button id="save-note">保存</button>
+    </div>
+    <div id="saved-info"></div>
+  </div>
+  <div id="error-content" class="hidden">
+    <p>无法在此页面使用</p>
+  </div>
+  <!-- 引入JavaScript -->
+  <script src="popup.js"></script>
+</body>
+</html>
